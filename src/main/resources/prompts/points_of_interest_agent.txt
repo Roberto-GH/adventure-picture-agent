@@ -1,0 +1,8 @@
+Given the location in:
+{description_and_location}
+Please list points of interest (POI)
+in the area no further than a kilometer away
+using the google_maps tool.
+Each POI should have a name and a description.
+Do not mention distances in your response.
+And do not start with introductory text for the list.

@@ -1,0 +1,7 @@
+Analyze the picture and return:
+- a detailed description of the content of the picture
+- the location where this picture was probably taken
+Return the result as JSON, without any commentary
+or Markdown code block notation, in the form:
+{"description": "The Eiffel tower from the Champs de Mars on a sunny day",
+"location": "Eiffel tower, Paris, France"}

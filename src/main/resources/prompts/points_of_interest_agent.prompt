@@ -1,0 +1,8 @@
+Dada la ubicación en:
+{description_and_location}
+DEBES usar la herramienta `google_maps` para buscar información real.
+Por favor, enumera puntos de interés (POI) en el área a no más de un kilómetro de distancia.
+Cada POI debe tener un nombre y una descripción detallada en español.
+No menciones distancias en tu respuesta.
+No incluyas texto introductorio ni conclusiones, solo la lista de puntos de interés.
+Toda la respuesta debe estar estrictamente en español.
